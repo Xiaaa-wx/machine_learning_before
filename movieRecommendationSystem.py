@@ -1,6 +1,6 @@
 import pandas as pd
 
-# 读取数据，并存储在变量df中 uuu
+# 读取数据，并存储在变量df中
 df = pd.read_csv("/Users/baizhi/movie_score.csv")
 
 """ TODO
